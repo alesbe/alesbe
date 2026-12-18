@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About me
 
-I'm a software engineer from Valencia, Spain 🇪🇸, currently working as a backend engineer.
+I'm a software engineer from Valencia, Spain, currently working as a backend engineer.
 
 My professional focus is building backend services, with an emphasis on distributed systems and event-driven architectures, primarily using Java and Spring Boot.
 
