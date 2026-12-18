@@ -1,74 +1,34 @@
-## Welcome to my profile! 🥞
+<div align="center">
 
-Code your dreams, develop your ideas! 🚀
-<br><br>
-All my projects are organized in lists, make sure to check them!
+# Hi, I'm Álvaro! 👋
 
-<div>
-<a href="https://www.codewars.com/users/alesbe">
-  <img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=Codewars&logoColor=white">
-</a>
+**Backend Engineering & Systems Programming 🛠️**
 
-<a href="https://dev.to/alesbe">
-  <img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white">
-</a>
+"What I cannot create, I do not understand."  
+*— Richard Feynman*
 
-<a href="https://medium.com/@alesbe">
-  <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white">
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alvaroeb/)
+[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:aesparzabellver@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/alesbe/)
+
 </div>
 
-## Check my projects!
-- [🚀 NodeJS / ReactJS / Angular](https://github.com/stars/alesbe/lists/nodejs-reactjs)
-- [🧩 Algorithms ](https://github.com/stars/alesbe/lists/algorithms)
-- [☕ Java Projects](https://github.com/stars/alesbe/lists/java-projects)
-- [🎨 Front-End Design](https://github.com/stars/alesbe/lists/front-end-design)
-- [📡 Rust / C++](https://github.com/stars/alesbe/lists/rust-c)
-- [⚙️ Backend](https://github.com/stars/alesbe/lists/backend)
-- ...
-- 😄 I organized some of my projects in lists, but you can also check my repos!
+## 👨‍💻 About me
 
-## Interests
-- 🔮 App/Web development
-- ☁️ Cloud computing and descentralization
-- ⚙️ Low-level programming and understand how things works
-- 📜 Learning new programming languages and paradigms
-- 🐧 [Linux](https://github.com/alesbe/dotfiles)
-- 🧰 Open source projects
+I'm a software engineer from Valencia, Spain 🇪🇸, currently working as a backend engineer.
 
-## Languages
-- ☕ Java
-- 🗺️ Javascript / Typescript
-- 🐍 Python
-- 🖼️ HTML / SCSS
-- 🔩 C++
-- ...
-- 🧠 Those are my main ones, but I have ease to learn new languages and frameworks!
+My professional focus is building backend services, with an emphasis on distributed systems and event-driven architectures, primarily using Java and Spring Boot.
 
-## Frameworks and technologies
-- 📐 Angular
-- 🏵️ Spring Boot
-- ⚛️ ReactJS
-- 🔋 NodeJS
-- 🍃 MongoDB
-- 💽 MySQL
-- 🐳 Docker / Docker Compose
-- 🧶 Git
-- 🪁 Express.js
-- 🎢 Socket.IO / Socket.IO Client
-- ...
-- 🛠️ These are my most used, but I also worked with others!
+Outside of work, I enjoy going deeper into computer science: systems programming, operating systems, memory management, networking and algorithms. I learn by building things from scratch, experimenting and understanding the abstractions we use every day.
 
-## Articles
-- [🐳 Improve any project — Why everyone is talking about Docker?](https://medium.com/@alesbe/docker-101-dockerizing-your-first-app-650613959cf7)
+## 🚀 What I'm working on right now
 
-## Specialized courses
-- 📗 [NodeJS](https://www.udemy.com/course/node-de-cero-a-experto/)
-- 📘 [React](https://www.udemy.com/course/react-cero-experto/)
-- 📙 [React Native](https://www.udemy.com/course/react-native-fh/)
-- 📕 [The Odin Project](https://www.theodinproject.com/)
-- 📒 [Kubernetes](https://www.udemy.com/course/learn-kubernetes/)
+- Reimplementing Unix command-line utilities for Windows in C, using the native Win32 API.
+- Researching about memory management, system calls and low-level programming.
+- Deepening my knowledge of software architecture and distributed systems.
 
-## Contact
-- 📧 alesbe.dev@gmail.com
-- 🛜 [LinkedIn](https://www.linkedin.com/in/alvaroeb/)
+## 📚 Writing & learning
+
+- 🐳 [Docker 101 — Dockerizing your first app](https://medium.com/@alesbe/docker-101-dockerizing-your-first-app-650613959cf7)
+- ✍️ [Technical articles on Medium](https://medium.com/@alesbe) and [DEV Community](https://dev.to/alesbe)
+- 🥋 [Codewars](https://www.codewars.com/users/alesbe)
